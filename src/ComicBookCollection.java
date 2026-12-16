@@ -24,6 +24,8 @@ public class ComicBookCollection {
       this.numOfComics = numOfComics;
       this.totalValue = totalValue;
       this.isInsured = isInsured;
+      
+      comicCount++;
    }
    
    public ComicBookCollection(String name, String owner, int numOfComics, String favoriteCharacter, ComicBook favoriteComic, double totalValue, boolean isInsured) {
@@ -34,6 +36,8 @@ public class ComicBookCollection {
       this.favoriteComic = favoriteComic;
       this.totalValue = totalValue;
       this.isInsured = isInsured;
+      
+      comicCount++;
    }
    
    //getters
@@ -85,5 +89,10 @@ public class ComicBookCollection {
    //to String method
    public String toString() {
       return "name: "+name+" | owner: "+owner+" | number of comics: "+numOfComics+" | favorite character: "+favoriteCharacter+" | favorite comic: "+favoriteComic.toString()+" | total value: "+totalValue+"| is insured?: " +isInsured;
+   }
+   
+   //return comic counter
+   public static int getComicCounter() {
+      return comicCount;
    }
 }
