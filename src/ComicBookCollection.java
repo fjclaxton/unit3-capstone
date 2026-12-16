@@ -36,4 +36,54 @@ public class ComicBookCollection {
       this.isInsured = isInsured;
    }
    
+   //getters
+   public String getName() {
+      return name;
+   }
+   public String getOwner() {
+      return owner;
+   }
+   public int getNumOfComics() {
+      return numOfComics;
+   }
+   public String getFavoriteCharacter() {
+      return favoriteCharacter;
+   }
+   public String getFavoriteComic() {
+      return favoriteComic.toString();
+   }
+   public double getTotalValue() {
+      return totalValue;
+   }
+   public boolean getIsInsured() {
+      return isInsured;
+   }
+   
+   //setters
+   public void setName(String name) {
+      this.name = name;
+   }
+   public void setOwner(String owner) {
+      this.owner = owner;
+   }
+   public void setNumOfComics(int numOfComics) {
+      this.numOfComics = numOfComics;
+   }
+   public void setFavoriteCharacter(String favoriteCharacter) {
+      this.favoriteCharacter = favoriteCharacter;
+   }
+   public void setFavoriteComic(ComicBook favoriteComic) {
+      this.favoriteComic = favoriteComic;
+   }
+   public void setTotalValue(double totalValue) {
+      this.totalValue = totalValue;
+   }
+   public void setIsInsured(boolean isInsured) {
+      this.isInsured = isInsured;
+   }
+   
+   //to String method
+   public String toString() {
+      return "name: "+name+" | owner: "+owner+" | number of comics: "+numOfComics+" | favorite character: "+favoriteCharacter+" | favorite comic: "+favoriteComic.toString()+" | total value: "+totalValue+"| is insured?: " +isInsured;
+   }
 }
