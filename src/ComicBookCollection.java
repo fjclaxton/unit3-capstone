@@ -17,13 +17,6 @@ public class ComicBookCollection {
       favoriteComic = new ComicBook("Incredible Hulk #340", 1988, 340, 450.00, "hulk", true);
       totalValue = 605.99;
       isInsured = false; 
-   }
-   
-   public ComicBookCollection(String owner, int numOfComics, double totalValue, boolean isInsured) {
-      this.owner = owner;
-      this.numOfComics = numOfComics;
-      this.totalValue = totalValue;
-      this.isInsured = isInsured;
       
       comicCount++;
    }
