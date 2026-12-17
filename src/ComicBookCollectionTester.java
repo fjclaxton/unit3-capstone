@@ -4,6 +4,10 @@ public class ComicBookCollectionTester {
       
       ComicBookCollection myCollection = new ComicBookCollection("my collection", "myself", 10, "Superman", myComic, 100.00, false);
       
+      System.out.println(myCollection.getName());
+      System.out.println(myCollection.getNumOfComics());
+      
+      
       ComicBookCollection johnsCollection = new ComicBookCollection();
    }
 }

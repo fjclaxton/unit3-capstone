@@ -36,8 +36,6 @@ public class ComicBookCollection {
       this.favoriteComic = favoriteComic;
       this.totalValue = totalValue;
       this.isInsured = isInsured;
-      
-      comicCount++;
    }
    
    //getters
@@ -53,8 +51,8 @@ public class ComicBookCollection {
    public String getFavoriteCharacter() {
       return favoriteCharacter;
    }
-   public String getFavoriteComic() {
-      return favoriteComic.toString();
+   public ComicBook getFavoriteComic() {
+      return favoriteComic;
    }
    public double getTotalValue() {
       return totalValue;
