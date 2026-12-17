@@ -6,8 +6,12 @@ public class ComicBookCollectionTester {
       
       System.out.println(myCollection.getName());
       System.out.println(myCollection.getNumOfComics());
-      
+      System.out.println(myCollection.getFavoriteComic().toString());
       
       ComicBookCollection johnsCollection = new ComicBookCollection();
+      
+      System.out.println(johnsCollection.getName());
+      System.out.println(johnsCollection.getNumOfComics());
+      System.out.println(johnsCollection.getFavoriteComic().toString());
    }
 }

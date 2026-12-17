@@ -28,6 +28,15 @@ public class ComicBookCollection {
       comicCount++;
    }
    
+   public ComicBookCollection(String owner, int numOfComics, ComicBook favoriteComic, double totalValue) {
+      this.owner = owner;
+      this.numOfComics = numOfComics;
+      this.favoriteComic = favoriteComic;
+      this.totalValue = totalValue;
+      
+      comicCount++;
+   }
+   
    public ComicBookCollection(String name, String owner, int numOfComics, String favoriteCharacter, ComicBook favoriteComic, double totalValue, boolean isInsured) {
       this.name = name;
       this.owner = owner;
@@ -36,6 +45,8 @@ public class ComicBookCollection {
       this.favoriteComic = favoriteComic;
       this.totalValue = totalValue;
       this.isInsured = isInsured;
+      
+      comicCount++;
    }
    
    //getters

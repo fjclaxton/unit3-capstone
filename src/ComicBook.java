@@ -8,6 +8,7 @@ public class ComicBook {
    
    public ComicBook() {
       name = "Action Comics #1";
+      year = 1948;
       issueNum = 1;
       value = 1250000.00;
       mainCharacter = "superman";
